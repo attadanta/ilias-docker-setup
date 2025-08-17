@@ -1,4 +1,4 @@
-# Docker setup for ILIAS 
+# Docker setup for ILIAS
 
 This repository builds an ubuntu-based image with the latest production version of ILIAS.
 
