@@ -4,19 +4,11 @@ apt-get install -y \
     git \
     apache2 \
     git \
-    php \
+    software-properties-common \
     openjdk-17-jdk \
     curl \
     wget \
     unzip \
     zip \
-    imagemagick \
-    php8.3 \
-    php-gd \
-    php-mysql \
-    php-mbstring \
-    php-imagick \
-    php-zip \
-    php-intl
-
+    imagemagick
 
