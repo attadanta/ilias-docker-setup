@@ -1,8 +1,6 @@
 FROM ubuntu:24.04 AS base_installation
 ENV DEBIAN_FRONTEND=noninteractive
 
-RUN apt-get update
-
 RUN mkdir /INSTALL
 ADD INSTALL /INSTALL
 ADD setup.sh /setup.sh
